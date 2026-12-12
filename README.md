@@ -28,28 +28,25 @@ CREATE TABLE rapido_rides (
 - Highest: Electronic City 20.42% | Lowest: HSR Layout 19.41%
 
 ### 2. Fare Increases With Traffic (Surge Pricing)
-Traffic | Avg Fare
-Jam | ₹396.87
-Heavy | ₹294.81
-Medium | ₹227.56
-Low | ₹194.26
-Jam costs 2x Low traffic.
+- Jam: Rs.396.87
+- Heavy: Rs.294.81
+- Medium: Rs.227.56
+- Low: Rs.194.26
+- Jam costs 2x Low traffic.
 
 ### 3. Whitefield & Electronic City = Highest Revenue BUT Slowest
-Zone | Revenue | Revenue Rank | Slowest Rank
-Whitefield | ₹53,95,514 | 1 | 1
-Electronic City | ₹53,65,501 | 2 | 2
-Marathahalli | ₹32,73,098 | 3 | 4
-Indiranagar | ₹31,97,827 | 4 | 3
-Koramangala | ₹17,00,344 | 5 | 6
-HSR Layout | ₹16,83,267 | 6 | 5
+- Whitefield: Rs.53,95,514 - Revenue Rank 1, Slowest Rank 1
+- Electronic City: Rs.53,65,501 - Revenue Rank 2, Slowest Rank 2
+- Marathahalli: Rs.32,73,098 - Revenue Rank 3, Slowest Rank 4
+- Indiranagar: Rs.31,97,827 - Revenue Rank 4, Slowest Rank 3
+- Koramangala: Rs.17,00,344 - Revenue Rank 5, Slowest Rank 6
+- HSR Layout: Rs.16,83,267 - Revenue Rank 6, Slowest Rank 5
 
 ### 4. Problem Zones - CASE WHEN Analysis
-Zone | Avg Delivery | Status
-Whitefield | 61.8 mins | 🔴 Critical - Need Drivers
-Electronic City | 61.6 mins | 🔴 Critical - Need Drivers
-Indiranagar | 32.6 mins | 🟡 Watch - Slow
-Marathahalli | 32.4 mins | 🟡 Watch - Slow
+- Whitefield: 61.8 mins - Critical - Need Drivers
+- Electronic City: 61.6 mins - Critical - Need Drivers
+- Indiranagar: 32.6 mins - Watch - Slow
+- Marathahalli: 32.4 mins - Watch - Slow
 
 ### 5. Top 3 Longest Rides
 - Electronic City: 95.9 mins for 24 km - Worst ride
